@@ -11,7 +11,7 @@ namespace MauiCRUDdemoMVVM.Services
     public class MonkeyService
     {
         HttpClient httpClient;
-        List<Monkey> monkeyList = new();
+        List<Monkey> monkeyList = new List<Monkey>();
         public MonkeyService()
         {
             httpClient = new HttpClient();

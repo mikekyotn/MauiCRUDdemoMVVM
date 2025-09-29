@@ -13,7 +13,7 @@ namespace MauiCRUDdemoMVVM.ViewModel
         string title;
 
         [ObservableProperty]
-        [NotifyPropertyChangedFor(nameof(isNotBusy))] // will tell IsNotBusy when isBusy changes
+        [NotifyPropertyChangedFor(nameof(IsNotBusy))] // will tell IsNotBusy when isBusy changes
         bool isBusy;
 
         public bool IsNotBusy => !isBusy;
